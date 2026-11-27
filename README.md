@@ -1,6 +1,6 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3500&pause=800&color=FFFFFF&center=true&vCenter=true&width=560&lines=Hi%2C+I'm+Muhammad+Rashid+K;2nd+Year+BCA+Student+%7C+AI+Enthusiast;Networking%2C+Linux+%26+Nix+Enthusiast)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3500&pause=800&color=FFFFFF&center=true&vCenter=true&width=560&lines=Hi%2C+I'm+Muhammad+Rashid+K;2nd+Year+BCA+Student+%7C+AI+Enthusiast;Networking+%26+Linux+Enthusiast)](https://git.io/typing-svg)
 
 [![GitHub](https://www.shieldcn.dev/badge/GitHub-%40mrashieee-181717.svg?logo=github&variant=branded&size=sm)](https://github.com/mrashieee)
 
@@ -12,9 +12,9 @@
 
 ## About Me
 
-I'm a second-year BCA student specialised in AI, based in Palakkad, Kerala, India. My coding journey started when my dad gave me his old laptop with Ubuntu — I started building games in Scratch, and the creativity and freedom of creating something from nothing hooked me for good. These days I'm diving into Computer Vision (Python), Linux internals and Nix, and Cisco networking — working toward DevOps — with the occasional ESP32 tinkering on the side. Outside code, I love gaming.
+I'm a second-year BCA student specialised in AI, based in Palakkad, Kerala, India. My coding journey started when my dad gave me his old laptop with Ubuntu — I started building games in Scratch, and the creativity and freedom of creating something from nothing hooked me for good. These days I'm diving into Computer Vision (Python), Linux internals, and Cisco networking — working toward DevOps — with the occasional ESP32 tinkering on the side. Outside code, I love gaming.
 
-**Setup:** ASUS TUF Gaming F15 · i7-12700H · RTX 4060 · Fedora Linux · Nix · Emacs
+**Setup:** ASUS TUF Gaming F15 · i7-12700H · RTX 4060 · Fedora Linux · Emacs
 
 ## Skills & Technologies
 
