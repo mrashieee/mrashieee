@@ -1,36 +1,65 @@
-<div align="center">
+# Muhammad Rashid K
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&duration=3500&pause=800&color=FFFFFF&center=true&vCenter=true&width=560&lines=Hi%2C+I'm+Muhammad+Rashid+K;2nd+Year+BCA+Student+%7C+AI+Enthusiast;Networking+%26+Linux+Enthusiast)](https://git.io/typing-svg)
+**2nd-year BCA (AI) student · Python · Cisco networking → DevOps**
 
-[![GitHub](https://www.shieldcn.dev/badge/GitHub-%40mrashieee-181717.svg?logo=github&variant=branded&size=sm)](https://github.com/mrashieee)
+Palakkad, Kerala, India · [LinkedIn](https://www.linkedin.com/in/muhammad-rashid-k/)
 
-[![GitHub Followers](https://www.shieldcn.dev/github/followers/mrashieee.svg?variant=secondary&size=sm)](https://github.com/mrashieee?tab=followers) [![GitHub Stars](https://www.shieldcn.dev/github/user-stars/mrashieee.svg?variant=secondary&size=sm)](https://github.com/mrashieee?tab=repositories) [![Public Repos](https://www.shieldcn.dev/badge/Repos-11-2563eb.svg?logo=github&variant=secondary&size=sm)](https://github.com/mrashieee?tab=repositories) ![Location](https://www.shieldcn.dev/badge/Location-India-6366f1.svg?logo=googlemaps&variant=ghost&size=sm)
+I started with Scratch on my dad's old Ubuntu laptop and never stopped building. These days I learn by shipping small tools — computer vision in Python, Linux internals, and Cisco networking — with DevOps as the goal. Outside code, I'm usually gaming.
 
-[![Instagram](https://www.shieldcn.dev/badge/Instagram-%40mrashieee-E4405F.svg?logo=instagram&variant=branded&size=sm)](https://www.instagram.com/mrashieee) [![LinkedIn](https://www.shieldcn.dev/badge/LinkedIn-Muhammad%20Rashid%20K-0A66C2.svg?logo=linkedin&variant=branded&size=sm)](https://www.linkedin.com/in/muhammad-rashid-k/) [![YouTube](https://www.shieldcn.dev/badge/YouTube-%40rashocean-FF0000.svg?logo=youtube&variant=branded&size=sm)](https://youtube.com/@rashocean)
+## Currently
 
-</div>
+- Working through **Cisco Networking Basics** — notes through [Module 11: DHCP](https://github.com/mrashieee/studying-cisco-networking/blob/main/modules/module-11.md)
+- Practising computer vision with OpenCV and MediaPipe — most recently [farm-shed-helper](https://github.com/mrashieee/farm-shed-helper-personal)
+- Building toward DevOps: Linux fundamentals, networking, and self-hosted tools
 
-## About Me
+## Featured work
 
-I'm a second-year BCA student specialised in AI, based in Palakkad, Kerala, India. My coding journey started when my dad gave me his old laptop with Ubuntu — I started building games in Scratch, and the creativity and freedom of creating something from nothing hooked me for good. These days I'm diving into Computer Vision (Python), Linux internals, and Cisco networking — working toward DevOps — with the occasional ESP32 tinkering on the side. Outside code, I love gaming.
+| Project | What it does | Stack | Status | Links |
+| --- | --- | --- | --- | --- |
+| **AirMitra** | Turns live AQI into a household action plan, in 13 Indian languages | TypeScript · AI-assisted | Live | [Demo](https://airmitra-app.vercel.app) · [Code](https://github.com/mrashieee/airmitra-challenge6) |
+| **room-check** | Self-hosted presenter assistant with QR polls, surveys, and Live Hands | Node.js · WebSocket · AI-assisted | v3.1.1 | [Code](https://github.com/mrashieee/room-check) |
+| **farm-shed-helper** | Touchless shed dashboard: palm to lock, point to toggle motor, light, and door | Python · OpenCV · MediaPipe | Prototype | [Code](https://github.com/mrashieee/farm-shed-helper-personal) |
+| **studying-cisco-networking** | Module notes and Packet Tracer labs, redone natively on Linux | Cisco Packet Tracer · Linux | Ongoing | [Notes](https://github.com/mrashieee/studying-cisco-networking) |
+| **todo-py** | Gamified terminal task and habit tracker with XP and levels | Python | CS50P | [Code](https://github.com/mrashieee/todo-py) |
 
-**Setup:** ASUS TUF Gaming F15 · i7-12700H · RTX 4060 · Fedora Linux · Emacs
+## Case study: room-check
 
-## Skills & Technologies
+<p align="center">
+  <img src="https://raw.githubusercontent.com/mrashieee/room-check/main/docs/host-stage.png" alt="Room Check projector screen showing a QR join code and live poll results" width="640" />
+</p>
 
-![Python](https://www.shieldcn.dev/badge/-Python-3776AB.svg?logo=python&variant=branded&size=sm) ![C++](https://www.shieldcn.dev/badge/-C%2B%2B-00599C.svg?logo=cplusplus&variant=branded&size=sm) ![Linux](https://www.shieldcn.dev/badge/-Linux-FCC624.svg?logo=linux&variant=branded&size=sm) ![Fedora](https://www.shieldcn.dev/badge/-Fedora-51A2DA.svg?logo=fedora&variant=branded&size=sm) ![Cisco](https://www.shieldcn.dev/badge/-Cisco-1BA0D7.svg?logo=cisco&variant=branded&size=sm)
+Room Check started from a simple constraint: the presenter's laptop should own the deck and the state, even when the room's Wi-Fi is unreliable.
 
-## Featured Projects
+- **Constraints:** the audience joins from a phone with no app, the projector stays local, and there is no media server.
+- **Design:** Node.js and WebSocket for live state, QR pairing for the phone controller, and a temporary Cloudflare tunnel for the audience page and API only — not for video.
+- **Result:** v3.1.1, MIT-licensed, with slides, polls, surveys, Live Hands, and a downloadable share card.
 
-- [**AirMitra**](https://github.com/mrashieee/airmitra-challenge6) — data-first PWA that turns live AQI into a household action plan, in 13 Indian languages (PromptWars Challenge 06)
-- [**room-check**](https://github.com/mrashieee/room-check) — self-hosted presenter assistant with QR audience polls and a big-screen reveal
-- [**farm-shed-helper**](https://github.com/mrashieee/farm-shed-helper-personal) — touchless farm-shed dashboard using on-device MediaPipe hand tracking
-- [**Studying Cisco Networking**](https://github.com/mrashieee/studying-cisco-networking) — my networking notes and Packet Tracer labs on the way to DevOps
-- [**todo-py**](https://github.com/mrashieee/todo-py) — gamified CLI task & habit tracker with XP and levels (my CS50P final project)
+[Code](https://github.com/mrashieee/room-check) · [Full README](https://github.com/mrashieee/room-check#readme)
 
-## Stats Overview
+## Start here
 
-![Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mrashieee&theme=gruvbox) ![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=mrashieee&theme=gruvbox) ![Productive Time](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=mrashieee&theme=gruvbox&utcOffset=5.5)
+- **The live product** → [AirMitra](https://airmitra-app.vercel.app)
+- **The engineering story** → [room-check](#case-study-room-check)
+- **The learning log** → [studying-cisco-networking](https://github.com/mrashieee/studying-cisco-networking)
+- **The fun prototype** → [farm-shed-helper](https://github.com/mrashieee/farm-shed-helper-personal)
 
-[![Readme Quotes](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=gruvbox)](https://github.com/piyushsuthar/github-readme-quotes)
+## Toolbox
 
+- **Languages:** Python, C++
+- **Systems:** Fedora Linux, Emacs
+- **Networking:** Cisco Packet Tracer, TCP/IP fundamentals
+- **Vision:** OpenCV, MediaPipe
+
+## How I build
+
+I learn by shipping small tools and writing down what breaks. Some projects here are built with AI assistance — I label those, and I only list tools I can explain, change, and maintain myself.
+
+## Setup
+
+ASUS TUF Gaming F15 · i7-12700H · RTX 4060 · Fedora Linux · Emacs
+
+---
+
+Want to talk networking, computer vision, or self-hosted tools? [Find me on LinkedIn](https://www.linkedin.com/in/muhammad-rashid-k/).
+
+<sub>Last updated: November 2026</sub>
