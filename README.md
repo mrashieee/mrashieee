@@ -18,7 +18,7 @@ I'm a second-year BCA student specialised in AI, based in Palakkad, Kerala, Indi
 
 ## Skills & Technologies
 
-![Python](https://www.shieldcn.dev/badge/-Python-3776AB.svg?logo=python&variant=branded&size=sm) ![C++](https://www.shieldcn.dev/badge/-C%2B%2B-00599C.svg?logo=cplusplus&variant=branded&size=sm) ![Linux](https://www.shieldcn.dev/badge/-Linux-FCC624.svg?logo=linux&variant=branded&size=sm) ![Fedora](https://www.shieldcn.dev/badge/-Fedora-51A2DA.svg?logo=fedora&variant=branded&size=sm) ![Nix](https://www.shieldcn.dev/badge/-Nix-5277C3.svg?logo=nixos&variant=branded&size=sm) ![Cisco](https://www.shieldcn.dev/badge/-Cisco-1BA0D7.svg?logo=cisco&variant=branded&size=sm)
+![Python](https://www.shieldcn.dev/badge/-Python-3776AB.svg?logo=python&variant=branded&size=sm) ![C++](https://www.shieldcn.dev/badge/-C%2B%2B-00599C.svg?logo=cplusplus&variant=branded&size=sm) ![Linux](https://www.shieldcn.dev/badge/-Linux-FCC624.svg?logo=linux&variant=branded&size=sm) ![Fedora](https://www.shieldcn.dev/badge/-Fedora-51A2DA.svg?logo=fedora&variant=branded&size=sm) ![Cisco](https://www.shieldcn.dev/badge/-Cisco-1BA0D7.svg?logo=cisco&variant=branded&size=sm)
 
 ## Featured Projects
 
