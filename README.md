@@ -1,10 +1,10 @@
 # Muhammad Rashid K
 
-I'm a second year BCA (AI) student in Palakkad, Kerala. I got into code through Scratch on my dad's old Ubuntu laptop, and now I learn by building small tools. Most of that is computer vision in Python, Linux, and Cisco networking. I'm working toward DevOps. Outside code, I'm usually gaming.
+I'm a second year BCA (AI) student in Palakkad, Kerala. I got into code through Scratch on my dad's old Ubuntu laptop, and now I learn by building small tools. Most of that is Python, Linux, and Cisco networking. I'm working toward DevOps. Outside code, I'm usually gaming.
 
 ## Right now
 
-I'm going through Cisco Networking Basics and writing up each module. At the moment I'm on [Module 11: DHCP](https://github.com/mrashieee/studying-cisco-networking/blob/main/modules/module-11.md). I'm also playing with OpenCV and MediaPipe; the latest thing I made is [Farm Shed Helper](https://github.com/mrashieee/farm-shed-helper-personal). The bigger goal is DevOps, so I'm getting more comfortable with Linux and running my own tools.
+I'm going through Cisco Networking Basics and writing up each module. At the moment I'm on [Module 11: DHCP](https://github.com/mrashieee/studying-cisco-networking/blob/main/modules/module-11.md). The bigger goal is DevOps, so I'm spending most of my time on Linux and learning to run my own tools.
 
 ## Projects
 
@@ -22,7 +22,7 @@ A presenter tool for polls, surveys, and Live Hands without a cloud account or a
 
 ### Farm Shed Helper
 
-A touchless dashboard for a farm shed. Show your palm to lock, point at a box to toggle the motor, light, or door. Python, OpenCV, and MediaPipe.
+A touchless dashboard for a farm shed, built for a Saturday hack night. Show your palm to lock, point at a box to toggle the motor, light, or door. Python, OpenCV, and MediaPipe.
 
 [Code](https://github.com/mrashieee/farm-shed-helper-personal)
 
@@ -51,10 +51,10 @@ Room Check started with one constraint: the presenter's laptop should own the de
 
 ## Tools
 
-Python and a little C++. Fedora Linux and Emacs. Cisco Packet Tracer for networking labs, and OpenCV or MediaPipe for computer vision.
+Python and a little C++. Fedora Linux and Emacs. Cisco Packet Tracer for networking labs.
 
 **Setup:** ASUS TUF Gaming F15, i7-12700H, RTX 4060, Fedora Linux, Emacs
 
-If you want to talk networking, computer vision, or tools I host myself, find me on [LinkedIn](https://www.linkedin.com/in/muhammad-rashid-k/).
+If you want to talk networking, Linux, or tools I host myself, find me on [LinkedIn](https://www.linkedin.com/in/muhammad-rashid-k/).
 
 <sub>Last updated: November 2026</sub>
