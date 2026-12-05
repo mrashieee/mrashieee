@@ -4,7 +4,7 @@
 
 [Paper](pdfs/ai-on-edge-paper.pdf) · [Slides](pdfs/ai-on-edge-slides.pdf)
 
-Student review paper, not peer reviewed.
+Student literature review for the ALISS 2026 seminar series. Not a peer-reviewed publication.
 
 ## Abstract
 
