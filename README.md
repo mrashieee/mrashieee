@@ -88,11 +88,17 @@ Room Check, AirMitra, and Farm Shed were built with AI help. Farm Shed was built
 | AI / ML | Python, CS50P, TinyML reading | exploring |
 | Cisco Networking Basics | Module 11: DHCP | in progress |
 
+## Writing
+
+Two ALISS seminar papers, written separately. Both are student review papers, not peer reviewed.
+
+- **[AI on Edge](writing/ai-on-edge.md)** · TinyML and local inference across ESP32, Arduino, and Raspberry Pi. ALISS 2026.
+- **[Network Security and Forensic Footprints](writing/network-security-forensics.md)** · How Windows and Linux differ in telemetry, intrusion visibility, and forensic traces. ALISS 2025/26.
+
 ## Receipts
 
 - **CS50P** from Harvard CS50, 2026. [Certificate](https://cs50.harvard.edu/certificates/ef3de967-cda8-46ca-b6cb-fa2f5b976889). Nine problem sets and the final project above.
 - **Cisco Packet Tracer** Getting Started certificate, October 2026. [Certificate](assets/cisco-packet-tracer-certificate.pdf).
-- **ALISS seminars**: TinyML and edge AI in 2026, and network security and forensic footprints in 2025 to 2026. Student seminar work, not peer reviewed.
 
 ## Cisco log
 
