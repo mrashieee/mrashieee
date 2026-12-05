@@ -19,7 +19,26 @@ I'm open to **AI, ML, and DevOps internships** in Kerala, remote, or anywhere.
 </tr>
 </table>
 
-## Featured node: AirMitra
+## Featured: Room Check
+
+<p align="center">
+  <a href="https://github.com/mrashieee/room-check">
+    <img src="https://raw.githubusercontent.com/mrashieee/room-check/main/docs/host-stage.png" alt="Room Check projector screen with a QR join code and live poll results" width="720" />
+  </a>
+</p>
+
+Room Check, shipped in October 2026, is a presenter tool for the room in front of you and the people joining from somewhere else. The laptop owns the deck and the state. The audience joins from a phone by QR for polls, surveys, and Live Hands, while the presenter controls the deck from the phone or the host screen.
+
+- **Local first.** The projector and the deck stay on the presenter laptop.
+- **QR audience, no app.** Phones join through a temporary Cloudflare tunnel for the page and API only.
+- **No video stack.** No WebRTC, no TURN, no media server. That was on purpose.
+- **Tested release.** v3.1.1 with 24 unit tests, 15 Chromium workflows, and CI on Node 22 and 24.
+
+**Stack:** Node, Express, WebSocket, Playwright, GitHub Actions.
+
+[Code](https://github.com/mrashieee/room-check) · [Full README](https://github.com/mrashieee/room-check#readme)
+
+## Also featured: AirMitra
 
 <p align="center">
   <a href="https://airmitra-app.vercel.app">
@@ -41,16 +60,15 @@ What makes it interesting:
 
 [Live](https://airmitra-app.vercel.app) · [Demo](https://mrashieee.github.io/airmitra/) · [Code](https://github.com/mrashieee/airmitra) · [How it works](https://github.com/mrashieee/airmitra#readme)
 
-## Other hosts
+## Other nodes
 
 | Project | When | What it does | Stack | Status |
 | --- | --- | --- | --- | --- |
-| **[Room Check](https://github.com/mrashieee/room-check)** | Oct 2026 | Presenter tool you host yourself, with QR polls, surveys, and Live Hands | Node, WebSocket | v3.1.1 |
 | **[Farm Shed](https://github.com/mrashieee/farm-shed-helper-personal)** | Nov 2026 | Touchless shed dashboard with palm lock and dwell controls | Python, OpenCV, MediaPipe | Prototype |
 | **[Cisco Notes](https://github.com/mrashieee/studying-cisco-networking)** | Oct 2026 | Cisco Networking Basics notes and Packet Tracer labs | Packet Tracer, Linux | In progress |
 | **[ToDo Py](https://github.com/mrashieee/todo-py)** | May 2026 | CS50P final project: gamified terminal task tracker | Python | Done |
 
-AirMitra and Room Check were built with AI help. Farm Shed was built at TinkerHub Saturday Hack Night with a teammate. I mention this so I don't overclaim the stack.
+Room Check, AirMitra, and Farm Shed were built with AI help. Farm Shed was built at TinkerHub Saturday Hack Night with a teammate. I mention this so I don't overclaim the stack.
 
 ## Currently
 
@@ -64,8 +82,6 @@ AirMitra and Room Check were built with AI help. Farm Shed was built at TinkerHu
 
 - **CS50P** from Harvard CS50, 2026. Nine problem sets and the final project above.
 - **Cisco Packet Tracer** Getting Started certificate, October 2026.
-- **Room Check** v3.1.1, with 24 unit tests, 15 Chromium workflows, and CI on Node 22 and 24.
-- **AirMitra** live in 13 languages across 1,238 cities, shipped for web, Android, and desktop.
 - **ALISS seminars**: TinyML and edge AI in 2026, and network security and forensic footprints in 2025 to 2026. Student seminar work, not peer reviewed.
 
 ## Cisco log
