@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">How the projects connect</title>
+  <desc id="desc">Data and control flow across five small systems: AirMitra reads CPCB, OpenAQ and CAMS for a household brief; Room Check links phones and a projector; Farm Shed turns webcam frames into simulated controls; Cisco Notes turns Packet Tracer labs into Linux practice; ToDo Py stores tasks in JSON.</desc>
+
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="1" />
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#475569" />
+    </marker>
+  </defs>
+
+  <rect width="1200" height="520" fill="#0B1220" />
+  <rect width="1200" height="520" fill="url(#grid)" opacity="0.6" />
+  <rect x="0.5" y="0.5" width="1199" height="519" rx="14" fill="none" stroke="#1E293B" />
+
+  <text x="48" y="58" font-family="'JetBrains Mono','Fira Code',monospace" font-size="20" font-weight="700" letter-spacing="2" fill="#7DD3FC">HOW THE PIECES CONNECT</text>
+  <text x="48" y="82" font-family="'JetBrains Mono','Fira Code',monospace" font-size="12" fill="#94A3B8">data and control flow across five small systems</text>
+
+  <g font-family="'JetBrains Mono','Fira Code',monospace">
+    <!-- AirMitra -->
+    <rect x="48" y="120" width="300" height="56" rx="8" fill="#111827" stroke="#334155" />
+    <text x="198" y="153" text-anchor="middle" font-size="13" fill="#94A3B8">CPCB / OpenAQ / CAMS</text>
+    <line x1="348" y1="148" x2="442" y2="148" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" />
+    <text x="395" y="140" text-anchor="middle" font-size="10" fill="#64748B">HTTP</text>
+    <rect x="450" y="120" width="300" height="56" rx="8" fill="#0F172A" stroke="#7DD3FC" />
+    <text x="600" y="153" text-anchor="middle" font-size="14" font-weight="700" fill="#7DD3FC">AirMitra <tspan font-weight="400" fill="#64748B">live</tspan></text>
+    <line x1="750" y1="148" x2="844" y2="148" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" />
+    <text x="797" y="140" text-anchor="middle" font-size="10" fill="#64748B">brief</text>
+    <rect x="852" y="120" width="300" height="56" rx="8" fill="#111827" stroke="#334155" />
+    <text x="1002" y="153" text-anchor="middle" font-size="13" fill="#94A3B8">Household brief</text>
+
+    <!-- Room Check -->
+    <rect x="48" y="196" width="300" height="56" rx="8" fill="#111827" stroke="#334155" />
+    <text x="198" y="229" text-anchor="middle" font-size="13" fill="#94A3B8">Phones (QR)</text>
+    <line x1="348" y1="224" x2="442" y2="224" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" />
+    <text x="395" y="216" text-anchor="middle" font-size="10" fill="#64748B">QR</text>
+    <rect x="450" y="196" width="300" height="56" rx="8" fill="#0F172A" stroke="#FBBF24" />
+    <text x="600" y="229" text-anchor="middle" font-size="14" font-weight="700" fill="#FBBF24">Room Check <tspan font-weight="400" fill="#94A3B8">v3.1.1</tspan></text>
+    <line x1="750" y1="224" x2="844" y2="224" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" />
+    <text x="797" y="216" text-anchor="middle" font-size="10" fill="#64748B">WebSocket</text>
+    <rect x="852" y="196" width="300" height="56" rx="8" fill="#111827" stroke="#334155" />
+    <text x="1002" y="229" text-anchor="middle" font-size="13" fill="#94A3B8">Projector</text>
+
+    <!-- Farm Shed -->
+    <rect x="48" y="272" width="300" height="56" rx="8" fill="#111827" stroke="#334155" />
+    <text x="198" y="305" text-anchor="middle" font-size="13" fill="#94A3B8">Webcam</text>
+    <line x1="348" y1="300" x2="442" y2="300" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" />
+    <text x="395" y="292" text-anchor="middle" font-size="10" fill="#64748B">frames</text>
+    <rect x="450" y="272" width="300" height="56" rx="8" fill="#0F172A" stroke="#334155" />
+    <text x="600" y="305" text-anchor="middle" font-size="14" font-weight="700" fill="#E2E8F0">Farm Shed <tspan font-weight="400" fill="#64748B">prototype</tspan></text>
+    <line x1="750" y1="300" x2="844" y2="300" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" />
+    <text x="797" y="292" text-anchor="middle" font-size="10" fill="#64748B">state</text>
+    <rect x="852" y="272" width="300" height="56" rx="8" fill="#111827" stroke="#334155" />
+    <text x="1002" y="305" text-anchor="middle" font-size="13" fill="#94A3B8">Simulated controls</text>
+
+    <!-- Cisco Notes -->
+    <rect x="48" y="348" width="300" height="56" rx="8" fill="#111827" stroke="#334155" />
+    <text x="198" y="381" text-anchor="middle" font-size="13" fill="#94A3B8">Packet Tracer</text>
+    <line x1="348" y1="376" x2="442" y2="376" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" />
+    <text x="395" y="368" text-anchor="middle" font-size="10" fill="#64748B">labs</text>
+    <rect x="450" y="348" width="300" height="56" rx="8" fill="#0F172A" stroke="#334155" />
+    <text x="600" y="381" text-anchor="middle" font-size="14" font-weight="700" fill="#E2E8F0">Cisco Notes <tspan font-weight="400" fill="#64748B">module 11</tspan></text>
+    <line x1="750" y1="376" x2="844" y2="376" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" />
+    <text x="797" y="368" text-anchor="middle" font-size="10" fill="#64748B">notes</text>
+    <rect x="852" y="348" width="300" height="56" rx="8" fill="#111827" stroke="#334155" />
+    <text x="1002" y="381" text-anchor="middle" font-size="13" fill="#94A3B8">Linux practice</text>
+
+    <!-- ToDo Py -->
+    <rect x="48" y="424" width="300" height="56" rx="8" fill="#111827" stroke="#334155" />
+    <text x="198" y="457" text-anchor="middle" font-size="13" fill="#94A3B8">Terminal</text>
+    <line x1="348" y1="452" x2="442" y2="452" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" />
+    <text x="395" y="444" text-anchor="middle" font-size="10" fill="#64748B">CLI</text>
+    <rect x="450" y="424" width="300" height="56" rx="8" fill="#0F172A" stroke="#334155" />
+    <text x="600" y="457" text-anchor="middle" font-size="14" font-weight="700" fill="#E2E8F0">ToDo Py <tspan font-weight="400" fill="#64748B">CS50P</tspan></text>
+    <line x1="750" y1="452" x2="844" y2="452" stroke="#475569" stroke-width="2" marker-end="url(#arrow)" />
+    <text x="797" y="444" text-anchor="middle" font-size="10" fill="#64748B">JSON</text>
+    <rect x="852" y="424" width="300" height="56" rx="8" fill="#111827" stroke="#334155" />
+    <text x="1002" y="457" text-anchor="middle" font-size="13" fill="#94A3B8">JSON file</text>
+  </g>
+</svg>

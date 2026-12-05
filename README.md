@@ -1,5 +1,8 @@
 <div align="center">
-  <img src="assets/banner-clean.svg" alt="Muhammad Rashid K, BCA AI student, networking to DevOps" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-clean.svg">
+    <img src="assets/banner-light.svg" alt="Muhammad Rashid K, BCA AI student, networking to DevOps" width="100%" />
+  </picture>
 </div>
 
 <table>
@@ -13,7 +16,7 @@ I'm a second year BCA (AI) student in Palakkad, Kerala. I learn by building smal
 
 I'm open to **AI, ML, and DevOps internships** in Kerala, remote, or anywhere.
 
-[Email](mailto:mrashieee@gmail.com) · [LinkedIn](https://www.linkedin.com/in/muhammad-rashid-k/) · [GitHub](https://github.com/mrashieee) · [YouTube](https://www.youtube.com/@rashocean) · [Instagram](https://www.instagram.com/rashocean/)
+[Email](mailto:mrashieee@gmail.com) · [Résumé](assets/muhammad-rashid-k-resume.pdf) · [LinkedIn](https://www.linkedin.com/in/muhammad-rashid-k/) · [GitHub](https://github.com/mrashieee) · [YouTube](https://www.youtube.com/@rashocean) · [Instagram](https://www.instagram.com/rashocean/)
 
 </td>
 </tr>
@@ -70,6 +73,13 @@ What makes it interesting:
 
 Room Check, AirMitra, and Farm Shed were built with AI help. Farm Shed was built at TinkerHub Saturday Hack Night with a teammate. I mention this so I don't overclaim the stack.
 
+## How the pieces connect
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/network-map-dark.svg">
+  <img src="assets/network-map-light.svg" alt="Project network map: AirMitra reads CPCB, OpenAQ and CAMS for a household brief; Room Check links phones and a projector; Farm Shed turns webcam frames into simulated controls; Cisco Notes turns Packet Tracer labs into Linux practice; ToDo Py stores tasks in JSON." width="100%" />
+</picture>
+
 ## Currently
 
 | Destination | Next hop | Status |
@@ -80,8 +90,8 @@ Room Check, AirMitra, and Farm Shed were built with AI help. Farm Shed was built
 
 ## Receipts
 
-- **CS50P** from Harvard CS50, 2026. Nine problem sets and the final project above.
-- **Cisco Packet Tracer** Getting Started certificate, October 2026.
+- **CS50P** from Harvard CS50, 2026. [Certificate](https://cs50.harvard.edu/certificates/ef3de967-cda8-46ca-b6cb-fa2f5b976889). Nine problem sets and the final project above.
+- **Cisco Packet Tracer** Getting Started certificate, October 2026. [Certificate](assets/cisco-packet-tracer-certificate.pdf).
 - **ALISS seminars**: TinyML and edge AI in 2026, and network security and forensic footprints in 2025 to 2026. Student seminar work, not peer reviewed.
 
 ## Cisco log
@@ -94,7 +104,7 @@ I write up each module as I go. Notes through [Module 11: DHCP](https://github.c
 
 **Open to AI, ML, and DevOps internships.**
 
-[Email](mailto:mrashieee@gmail.com) · [LinkedIn](https://www.linkedin.com/in/muhammad-rashid-k/) · [GitHub](https://github.com/mrashieee) · [YouTube](https://www.youtube.com/@rashocean) · [Instagram](https://www.instagram.com/rashocean/)
+[Email](mailto:mrashieee@gmail.com) · [Résumé](assets/muhammad-rashid-k-resume.pdf) · [LinkedIn](https://www.linkedin.com/in/muhammad-rashid-k/) · [GitHub](https://github.com/mrashieee) · [YouTube](https://www.youtube.com/@rashocean) · [Instagram](https://www.instagram.com/rashocean/)
 
 <sub>Last updated: December 2026</sub>
 

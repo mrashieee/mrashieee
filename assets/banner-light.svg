@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">Muhammad Rashid K, BCA AI student, networking to DevOps</title>
+  <desc id="desc">A light network-lab banner with a neofetch style system panel showing Fedora, the laptop, code tools and spoken languages.</desc>
+
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#E2E8F0" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="340" fill="#F8FAFC" />
+  <rect width="1200" height="340" fill="url(#grid)" opacity="0.7" />
+  <rect x="0.5" y="0.5" width="1199" height="339" rx="14" fill="none" stroke="#CBD5E1" />
+
+  <text x="48" y="96" font-family="'JetBrains Mono','Fira Code',monospace" font-size="40" font-weight="700" letter-spacing="1.5" fill="#0F172A">MUHAMMAD RASHID K</text>
+  <text x="48" y="140" font-family="'JetBrains Mono','Fira Code',monospace" font-size="17" fill="#0369A1">BCA (AI) STUDENT · NETWORKING → DEVOPS</text>
+  <text x="48" y="170" font-family="'JetBrains Mono','Fira Code',monospace" font-size="13" fill="#475569">PALAKKAD, KERALA, INDIA</text>
+  <text x="48" y="198" font-family="'JetBrains Mono','Fira Code',monospace" font-size="13" fill="#B45309">OPEN TO AI, ML AND DEVOPS INTERNSHIPS</text>
+
+  <text x="48" y="264" font-family="'JetBrains Mono','Fira Code',monospace" font-size="13" fill="#94A3B8">rashid@fedora:~$ whoami</text>
+  <text x="48" y="288" font-family="'JetBrains Mono','Fira Code',monospace" font-size="13" fill="#334155">student · builder · still learning</text>
+
+  <g>
+    <rect x="700" y="52" width="452" height="244" rx="12" fill="#FFFFFF" stroke="#CBD5E1" />
+
+    <text x="728" y="86" font-family="'JetBrains Mono','Fira Code',monospace" font-size="14" font-weight="700" fill="#0369A1">rashid<tspan fill="#B45309">@</tspan>fedora</text>
+    <text x="1124" y="86" text-anchor="end" font-family="'JetBrains Mono','Fira Code',monospace" font-size="11" fill="#94A3B8">neofetch</text>
+
+    <line x1="728" y1="100" x2="1124" y2="100" stroke="#E2E8F0" />
+
+    <g font-family="'JetBrains Mono','Fira Code',monospace" font-size="13">
+      <text x="728" y="128" fill="#64748B">OS</text>
+      <text x="824" y="128" fill="#0369A1">Fedora Linux</text>
+
+      <text x="728" y="147" fill="#64748B">Host</text>
+      <text x="824" y="147" fill="#1E293B">ASUS TUF Gaming F15</text>
+
+      <text x="728" y="166" fill="#64748B">CPU</text>
+      <text x="824" y="166" fill="#1E293B">Intel i7-12700H</text>
+
+      <text x="728" y="185" fill="#64748B">GPU</text>
+      <text x="824" y="185" fill="#1E293B">NVIDIA RTX 4060</text>
+
+      <text x="728" y="204" fill="#64748B">Editor</text>
+      <text x="824" y="204" fill="#1E293B">Emacs</text>
+
+      <text x="728" y="223" fill="#64748B">Shell</text>
+      <text x="824" y="223" fill="#1E293B">bash</text>
+
+      <text x="728" y="242" fill="#64748B">Code</text>
+      <text x="824" y="242" fill="#1E293B">Python, C, Bash</text>
+
+      <text x="728" y="261" fill="#64748B">Network</text>
+      <text x="824" y="261" fill="#B45309">Cisco Packet Tracer</text>
+
+      <text x="728" y="280" fill="#64748B">Spoken</text>
+      <text x="824" y="280" fill="#1E293B">English, Malayalam, Hindi</text>
+    </g>
+  </g>
+</svg>
