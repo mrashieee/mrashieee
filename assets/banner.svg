@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">Muhammad Rashid K, BCA AI student, networking to DevOps</title>
+  <desc id="desc">A dark network-lab banner with a route from Scratch through Python and Linux to Cisco and DevOps.</desc>
+
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="1" />
+    </pattern>
+    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="340" fill="#0B1220" />
+  <rect width="1200" height="340" fill="url(#grid)" opacity="0.6" />
+  <rect x="0.5" y="0.5" width="1199" height="339" rx="14" fill="none" stroke="#1E293B" />
+
+  <text x="48" y="96" font-family="'JetBrains Mono','Fira Code',monospace" font-size="40" font-weight="700" letter-spacing="1.5" fill="#F8FAFC">MUHAMMAD RASHID K</text>
+  <text x="48" y="140" font-family="'JetBrains Mono','Fira Code',monospace" font-size="17" fill="#7DD3FC">BCA (AI) STUDENT · NETWORKING → DEVOPS</text>
+  <text x="48" y="170" font-family="'JetBrains Mono','Fira Code',monospace" font-size="13" fill="#94A3B8">PALAKKAD, KERALA, INDIA</text>
+  <text x="48" y="198" font-family="'JetBrains Mono','Fira Code',monospace" font-size="13" fill="#FBBF24">OPEN TO AI, ML AND DEVOPS INTERNSHIPS</text>
+
+  <text x="48" y="264" font-family="'JetBrains Mono','Fira Code',monospace" font-size="13" fill="#64748B">rashid@fedora:~$ whoami</text>
+  <text x="48" y="288" font-family="'JetBrains Mono','Fira Code',monospace" font-size="13" fill="#CBD5E1">student · builder · still learning</text>
+
+  <line x1="850" y1="52" x2="850" y2="300" stroke="#334155" stroke-width="2" stroke-dasharray="4 7" />
+
+  <g font-family="'JetBrains Mono','Fira Code',monospace">
+    <circle cx="850" cy="64" r="6" fill="#7DD3FC" />
+    <text x="872" y="60" font-size="15" fill="#E2E8F0">scratch</text>
+    <text x="872" y="78" font-size="11" fill="#64748B">where it started</text>
+
+    <circle cx="850" cy="120" r="6" fill="#7DD3FC" />
+    <text x="872" y="116" font-size="15" fill="#E2E8F0">python</text>
+    <text x="872" y="134" font-size="11" fill="#64748B">daily driver</text>
+
+    <circle cx="850" cy="176" r="6" fill="#7DD3FC" />
+    <text x="872" y="172" font-size="15" fill="#E2E8F0">linux</text>
+    <text x="872" y="190" font-size="11" fill="#64748B">fedora + emacs</text>
+
+    <circle cx="850" cy="232" r="6" fill="#7DD3FC" />
+    <text x="872" y="228" font-size="15" fill="#E2E8F0">cisco</text>
+    <text x="872" y="246" font-size="11" fill="#64748B">module 11: dhcp</text>
+
+    <circle cx="850" cy="288" r="7" fill="#FBBF24" filter="url(#glow)" />
+    <text x="872" y="284" font-size="15" fill="#FBBF24">devops</text>
+    <text x="872" y="302" font-size="11" fill="#A16207">next stop</text>
+  </g>
+
+  <g fill="#1E293B">
+    <circle cx="1136" cy="48" r="3" />
+    <circle cx="1160" cy="48" r="3" />
+    <circle cx="1136" cy="72" r="3" />
+    <circle cx="1160" cy="72" r="3" />
+  </g>
+</svg>

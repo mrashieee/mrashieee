@@ -1,67 +1,89 @@
-# Muhammad Rashid K
+<div align="center">
+  <img src="assets/banner.svg" alt="Muhammad Rashid K, BCA AI student, networking to DevOps" width="100%" />
+</div>
 
-I'm a second-year BCA (AI) student in Palakkad, Kerala. I got into code through Scratch on my dad's old Ubuntu laptop, and now I learn by building small tools — mostly AI-enabled web apps, computer vision, Linux, and Cisco networking. I'm working toward DevOps. Outside code, I'm usually gaming.
+<table>
+<tr>
+<td width="28%" align="center" valign="top">
+  <img src="assets/photo.jpg" width="220" alt="Muhammad Rashid K" />
+</td>
+<td width="72%" valign="top">
 
-## Right now
+I'm a second year BCA (AI) student in Palakkad, Kerala. I learn by building small tools, mostly with Python and Linux, and I'm working through Cisco networking on the way to DevOps.
 
-I'm going through Cisco Networking Basics and writing up each module. At the moment I'm on [Module 11: DHCP](https://github.com/mrashieee/studying-cisco-networking/blob/main/modules/module-11.md). The bigger goal is DevOps, so I'm spending most of my time on Linux and learning to run my own tools.
+I'm open to **AI, ML, and DevOps internships** in Kerala, remote, or anywhere.
 
-## Selected work
+[Email](mailto:mrashieee@gmail.com) · [LinkedIn](https://www.linkedin.com/in/muhammad-rashid-k/) · [GitHub](https://github.com/mrashieee) · [YouTube](https://www.youtube.com/@rashocean) · [Instagram](https://www.instagram.com/rashocean/)
 
-### AirMitra — household air-quality coach for India
+</td>
+</tr>
+</table>
 
-<p align="center">
-  <a href="https://airmitra-app.vercel.app">
-    <img src="https://raw.githubusercontent.com/mrashieee/airmitra/master/docs/screenshots/home.jpg" alt="AirMitra Today screen — live Indian AQI, station median, weather and a household brief" width="720" />
-  </a>
-</p>
+## `traceroute devops`
 
-AirMitra turns live Indian AQI into a decision for a specific household, not a city average. It reads CPCB and OpenAQ ground stations, falls back to Open-Meteo CAMS only when no monitor is close, and uses the **median of the official stations** when a city has more than one.
+```text
+ 1  2025        bca-ai.local          started BCA (AI)
+ 2  May 2026    todo-py.local         CS50P final project
+ 3  Oct 2026    packet-tracer.local   Cisco Packet Tracer certificate
+ 4  Oct 2026    room-check.local      presenter tool
+ 5  Nov 2026    farm-shed.local       TinkerHub hack night prototype
+ 6  Nov 2026    airmitra.local        live AQI app
+ 7  next        devops.local          * * *
+```
 
-What makes it interesting:
+## Hosts
 
-- **Ground first, with receipts.** Every reading shows the source, station, distance and freshness. The station range is visible next to the headline.
-- **A household, not a city.** Family, conditions, home inventory and routine shape the Gemini brief and the “if you must go out” fallback. A rule engine returns the same shape if the model is unavailable.
-- **Home vs current.** Home is saved in Settings; current is set from the header or GPS and never overwrites home.
-- **13 Indian languages.** The interface, brief and answers follow the choice.
-- **A card for the family group.** A high-quality story card with best hours, three actions, the impact and one give-back idea. Public city pages need no login.
+| Project | What it does | Stack | Status |
+| --- | --- | --- | --- |
+| **[AirMitra](https://github.com/mrashieee/airmitra)** | Live AQI coach for Indian households, 1,238 cities and 13 languages | Next.js, Gemini, PWA | [Live](https://airmitra-app.vercel.app) |
+| **[Room Check](https://github.com/mrashieee/room-check)** | Presenter tool you host yourself, with QR polls, surveys, and Live Hands | Node, WebSocket | v3.1.1 |
+| **[Farm Shed](https://github.com/mrashieee/farm-shed-helper-personal)** | Touchless shed dashboard with palm lock and dwell controls | Python, OpenCV, MediaPipe | Prototype |
+| **[Cisco Notes](https://github.com/mrashieee/studying-cisco-networking)** | Cisco Networking Basics notes and Packet Tracer labs | Packet Tracer, Linux | In progress |
+| **[ToDo Py](https://github.com/mrashieee/todo-py)** | CS50P final project: gamified terminal task tracker | Python | Done |
 
-**Stack:** Next.js, TypeScript, Tailwind, Gemini, CPCB/OpenAQ, Open-Meteo CAMS, Vercel.
+AirMitra, Room Check, and Farm Shed were built with AI help. Farm Shed was built at TinkerHub Saturday Hack Night with a teammate.
 
-[Live](https://airmitra-app.vercel.app) · [Demo](https://mrashieee.github.io/airmitra/) · [Code](https://github.com/mrashieee/airmitra) · [How it works](https://github.com/mrashieee/airmitra#readme)
+## Currently
 
-### Room Check — self-hosted presenter assistant
+| Destination | Next hop | Status |
+| --- | --- | --- |
+| DevOps | Linux, networking, running my own tools | learning |
+| AI / ML | Python, CS50P, TinyML reading | exploring |
+| Cisco Networking Basics | Module 11: DHCP | in progress |
 
-A presenter tool for polls, surveys and Live Hands without a cloud account or a second screen. The laptop owns the deck; the audience joins by QR. Node.js and WebSocket for live state, a temporary Cloudflare tunnel for the audience page and API only, and no WebRTC or TURN. It's at v3.1.1 and uses the MIT license.
+## Receipts
 
-[Code](https://github.com/mrashieee/room-check) · [Full README](https://github.com/mrashieee/room-check#readme)
+- **CS50P** from Harvard CS50, 2026. Nine problem sets and the final project above.
+- **Cisco Packet Tracer** Getting Started certificate, October 2026.
+- **Room Check** v3.1.1, with 24 unit tests, 15 Chromium workflows, and CI on Node 22 and 24.
+- **AirMitra** live in 13 languages across 1,238 cities, shipped for web, Android, and desktop.
+- **ALISS seminars**: TinyML and edge AI in 2026, and network security and forensic footprints in 2025 to 2026. Student seminar work, not peer reviewed.
 
-### Farm Shed Helper — touchless computer vision
+## Cisco log
 
-A touchless dashboard for a farm shed. Show your palm to lock, point at a box to toggle the motor, light, or door. Python, OpenCV and MediaPipe, with a self-test that runs without a webcam.
+I write up each module as I go. Notes through [Module 11: DHCP](https://github.com/mrashieee/studying-cisco-networking/blob/main/modules/module-11.md), plus [labs](https://github.com/mrashieee/studying-cisco-networking/tree/main/labs) and the [full repo](https://github.com/mrashieee/studying-cisco-networking).
 
-[Code](https://github.com/mrashieee/farm-shed-helper-personal)
+## neofetch
 
-### Studying Cisco Networking
+```text
+rashid@fedora
+OS         Fedora Linux
+Host       ASUS TUF Gaming F15
+CPU        Intel i7-12700H
+GPU        NVIDIA RTX 4060
+Editor     Emacs
+Shell      bash
+Spoken     English, Malayalam, Hindi
+```
 
-My notes and Packet Tracer labs from Cisco Networking Basics, plus the same ideas redone on Linux.
+---
 
-[Notes](https://github.com/mrashieee/studying-cisco-networking)
+<div align="center">
 
-### todo-py
+**Open to AI, ML, and DevOps internships.**
 
-My CS50P final project: a terminal task and habit tracker with XP and levels.
+[Email](mailto:mrashieee@gmail.com) · [LinkedIn](https://www.linkedin.com/in/muhammad-rashid-k/) · [GitHub](https://github.com/mrashieee) · [YouTube](https://www.youtube.com/@rashocean) · [Instagram](https://www.instagram.com/rashocean/)
 
-[Code](https://github.com/mrashieee/todo-py)
+<sub>Last updated: December 2026</sub>
 
-_AirMitra, Room Check and the demo videos were built with AI assistance. I mention it so I don't overclaim the stack._
-
-## Tools
-
-Python, TypeScript, JavaScript, a little C++. Next.js and React when the project needs a browser. Fedora Linux and Emacs. Cisco Packet Tracer for networking labs.
-
-**Setup:** ASUS TUF Gaming F15, i7-12700H, RTX 4060, Fedora Linux, Emacs
-
-If you want to talk networking, Linux, or tools I host myself, find me on [LinkedIn](https://www.linkedin.com/in/muhammad-rashid-k/).
-
-<sub>Last updated: November 2026</sub>
+</div>
