@@ -23,7 +23,7 @@ I'm open to **AI, ML, and DevOps internships** in Kerala, remote, or anywhere.
 
 <p align="center">
   <a href="https://github.com/mrashieee/room-check">
-    <img src="https://raw.githubusercontent.com/mrashieee/room-check/main/docs/host-stage.png" alt="Room Check projector screen with a QR join code and live poll results" width="720" />
+    <img src="https://raw.githubusercontent.com/mrashieee/room-check/main/docs/room-check-promo.png" alt="Room Check promo image: slides on the projector, polls, hands and surveys on every phone" width="720" />
   </a>
 </p>
 
@@ -41,8 +41,8 @@ Room Check, shipped in October 2026, is a presenter tool for the room in front o
 ## Also featured: AirMitra
 
 <p align="center">
-  <a href="https://airmitra-app.vercel.app">
-    <img src="https://raw.githubusercontent.com/mrashieee/airmitra/master/docs/screenshots/home.jpg" alt="AirMitra Today screen with live Indian AQI, station median, weather and a household brief" width="720" />
+  <a href="https://mrashieee.github.io/airmitra/">
+    <img src="https://raw.githubusercontent.com/mrashieee/airmitra/master/docs/video/Thumbnail_1280x720.jpg" alt="AirMitra promo video thumbnail: AQI is not advice, with live CPCB NAQI, 28 states, 8 UTs and 13 languages" width="720" />
   </a>
 </p>
 
