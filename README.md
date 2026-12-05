@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner-matrix.svg" alt="Muhammad Rashid K, BCA AI student, networking to DevOps" width="100%" />
+  <img src="assets/banner-matrix-v2.svg" alt="Muhammad Rashid K, BCA AI student, networking to DevOps" width="100%" />
 </div>
 
 <table>

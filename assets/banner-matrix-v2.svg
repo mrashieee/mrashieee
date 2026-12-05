@@ -6,13 +6,6 @@
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
       <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="1" />
     </pattern>
-    <filter id="greenGlow" x="-80%" y="-10%" width="260%" height="120%">
-      <feGaussianBlur stdDeviation="2.5" result="blur" />
-      <feMerge>
-        <feMergeNode in="blur" />
-        <feMergeNode in="SourceGraphic" />
-      </feMerge>
-    </filter>
   </defs>
 
   <rect width="1200" height="340" fill="#0B1220" />
@@ -29,7 +22,7 @@
 
   <g>
     <rect x="700" y="52" width="452" height="244" rx="12" fill="#0F172A" stroke="#1E293B" />
-    <rect x="700" y="52" width="4" height="244" rx="2" fill="#39FF14" filter="url(#greenGlow)" />
+    <rect x="700" y="52" width="4" height="244" rx="2" fill="#39FF14" />
 
     <text x="728" y="86" font-family="'JetBrains Mono','Fira Code',monospace" font-size="14" font-weight="700" fill="#7DD3FC">rashid<tspan fill="#FBBF24">@</tspan>fedora</text>
     <text x="1124" y="86" text-anchor="end" font-family="'JetBrains Mono','Fira Code',monospace" font-size="11" fill="#475569">neofetch</text>
