@@ -22,7 +22,6 @@
 
   <g>
     <rect x="700" y="52" width="452" height="244" rx="12" fill="#0F172A" stroke="#1E293B" />
-    <rect x="700" y="52" width="4" height="244" rx="2" fill="#39FF14" />
 
     <text x="728" y="86" font-family="'JetBrains Mono','Fira Code',monospace" font-size="14" font-weight="700" fill="#7DD3FC">rashid<tspan fill="#FBBF24">@</tspan>fedora</text>
     <text x="1124" y="86" text-anchor="end" font-family="'JetBrains Mono','Fira Code',monospace" font-size="11" fill="#475569">neofetch</text>
