@@ -88,21 +88,6 @@ Room Check, AirMitra, and Farm Shed were built with AI help. Farm Shed was built
 
 I write up each module as I go. Notes through [Module 11: DHCP](https://github.com/mrashieee/studying-cisco-networking/blob/main/modules/module-11.md), plus [labs](https://github.com/mrashieee/studying-cisco-networking/tree/main/labs) and the [full repo](https://github.com/mrashieee/studying-cisco-networking).
 
-## neofetch
-
-```text
-rashid@fedora
-OS         Fedora Linux
-Host       ASUS TUF Gaming F15
-CPU        Intel i7-12700H
-GPU        NVIDIA RTX 4060
-Editor     Emacs
-Shell      bash
-Code       Python, C, Bash
-Network    Cisco Packet Tracer
-Spoken     English, Malayalam, Hindi
-```
-
 ---
 
 <div align="center">

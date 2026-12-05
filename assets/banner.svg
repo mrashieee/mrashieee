@@ -1,18 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
   <title id="title">Muhammad Rashid K, BCA AI student, networking to DevOps</title>
-  <desc id="desc">A dark network-lab banner with a route from Scratch through Python and Linux to Cisco and DevOps.</desc>
+  <desc id="desc">A dark network-lab banner with a neofetch style system panel showing Fedora, the laptop, code tools and spoken languages.</desc>
 
   <defs>
     <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
       <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E293B" stroke-width="1" />
     </pattern>
-    <filter id="glow" x="-80%" y="-80%" width="260%" height="260%">
-      <feGaussianBlur stdDeviation="5" result="blur" />
-      <feMerge>
-        <feMergeNode in="blur" />
-        <feMergeNode in="SourceGraphic" />
-      </feMerge>
-    </filter>
+    <linearGradient id="accent" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7DD3FC" />
+      <stop offset="1" stop-color="#FBBF24" />
+    </linearGradient>
   </defs>
 
   <rect width="1200" height="340" fill="#0B1220" />
@@ -27,34 +24,42 @@
   <text x="48" y="264" font-family="'JetBrains Mono','Fira Code',monospace" font-size="13" fill="#64748B">rashid@fedora:~$ whoami</text>
   <text x="48" y="288" font-family="'JetBrains Mono','Fira Code',monospace" font-size="13" fill="#CBD5E1">student · builder · still learning</text>
 
-  <line x1="850" y1="52" x2="850" y2="300" stroke="#334155" stroke-width="2" stroke-dasharray="4 7" />
+  <g>
+    <rect x="700" y="52" width="452" height="244" rx="12" fill="#0F172A" stroke="#1E293B" />
+    <rect x="700" y="52" width="4" height="244" rx="2" fill="url(#accent)" />
 
-  <g font-family="'JetBrains Mono','Fira Code',monospace">
-    <circle cx="850" cy="64" r="6" fill="#7DD3FC" />
-    <text x="872" y="60" font-size="15" fill="#E2E8F0">scratch</text>
-    <text x="872" y="78" font-size="11" fill="#64748B">where it started</text>
+    <text x="728" y="86" font-family="'JetBrains Mono','Fira Code',monospace" font-size="14" font-weight="700" fill="#7DD3FC">rashid<tspan fill="#FBBF24">@</tspan>fedora</text>
+    <text x="1124" y="86" text-anchor="end" font-family="'JetBrains Mono','Fira Code',monospace" font-size="11" fill="#475569">neofetch</text>
 
-    <circle cx="850" cy="120" r="6" fill="#7DD3FC" />
-    <text x="872" y="116" font-size="15" fill="#E2E8F0">python</text>
-    <text x="872" y="134" font-size="11" fill="#64748B">daily driver</text>
+    <line x1="728" y1="100" x2="1124" y2="100" stroke="#1E293B" />
 
-    <circle cx="850" cy="176" r="6" fill="#7DD3FC" />
-    <text x="872" y="172" font-size="15" fill="#E2E8F0">linux</text>
-    <text x="872" y="190" font-size="11" fill="#64748B">fedora + emacs</text>
+    <g font-family="'JetBrains Mono','Fira Code',monospace" font-size="13">
+      <text x="728" y="128" fill="#64748B">OS</text>
+      <text x="824" y="128" fill="#7DD3FC">Fedora Linux</text>
 
-    <circle cx="850" cy="232" r="6" fill="#7DD3FC" />
-    <text x="872" y="228" font-size="15" fill="#E2E8F0">cisco</text>
-    <text x="872" y="246" font-size="11" fill="#64748B">module 11: dhcp</text>
+      <text x="728" y="147" fill="#64748B">Host</text>
+      <text x="824" y="147" fill="#E2E8F0">ASUS TUF Gaming F15</text>
 
-    <circle cx="850" cy="288" r="7" fill="#FBBF24" filter="url(#glow)" />
-    <text x="872" y="284" font-size="15" fill="#FBBF24">devops</text>
-    <text x="872" y="302" font-size="11" fill="#A16207">next stop</text>
-  </g>
+      <text x="728" y="166" fill="#64748B">CPU</text>
+      <text x="824" y="166" fill="#E2E8F0">Intel i7-12700H</text>
 
-  <g fill="#1E293B">
-    <circle cx="1136" cy="48" r="3" />
-    <circle cx="1160" cy="48" r="3" />
-    <circle cx="1136" cy="72" r="3" />
-    <circle cx="1160" cy="72" r="3" />
+      <text x="728" y="185" fill="#64748B">GPU</text>
+      <text x="824" y="185" fill="#E2E8F0">NVIDIA RTX 4060</text>
+
+      <text x="728" y="204" fill="#64748B">Editor</text>
+      <text x="824" y="204" fill="#E2E8F0">Emacs</text>
+
+      <text x="728" y="223" fill="#64748B">Shell</text>
+      <text x="824" y="223" fill="#E2E8F0">bash</text>
+
+      <text x="728" y="242" fill="#64748B">Code</text>
+      <text x="824" y="242" fill="#E2E8F0">Python, C, Bash</text>
+
+      <text x="728" y="261" fill="#64748B">Network</text>
+      <text x="824" y="261" fill="#FBBF24">Cisco Packet Tracer</text>
+
+      <text x="728" y="280" fill="#64748B">Spoken</text>
+      <text x="824" y="280" fill="#E2E8F0">English, Malayalam, Hindi</text>
+    </g>
   </g>
 </svg>
