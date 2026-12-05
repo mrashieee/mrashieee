@@ -19,18 +19,6 @@ I'm open to **AI, ML, and DevOps internships** in Kerala, remote, or anywhere.
 </tr>
 </table>
 
-## `traceroute devops`
-
-```text
- 1  2025        bca-ai.local          started BCA (AI)
- 2  May 2026    todo-py.local         CS50P final project
- 3  Oct 2026    packet-tracer.local   Cisco Packet Tracer certificate
- 4  Oct 2026    room-check.local      presenter tool
- 5  Nov 2026    farm-shed.local       TinkerHub hack night prototype
- 6  Nov 2026    airmitra.local        live AQI app
- 7  next        devops.local          * * *
-```
-
 ## Featured node: AirMitra
 
 <p align="center">
@@ -39,7 +27,7 @@ I'm open to **AI, ML, and DevOps internships** in Kerala, remote, or anywhere.
   </a>
 </p>
 
-AirMitra turns live Indian AQI into a decision for a specific household, not a city average. It reads CPCB and OpenAQ ground stations, falls back to Open-Meteo CAMS only when no monitor is close, and uses the median of the official stations when a city has more than one.
+AirMitra, shipped in November 2026, turns live Indian AQI into a decision for a specific household, not a city average. It reads CPCB and OpenAQ ground stations, falls back to Open-Meteo CAMS only when no monitor is close, and uses the median of the official stations when a city has more than one.
 
 What makes it interesting:
 
@@ -53,14 +41,14 @@ What makes it interesting:
 
 [Live](https://airmitra-app.vercel.app) · [Demo](https://mrashieee.github.io/airmitra/) · [Code](https://github.com/mrashieee/airmitra) · [How it works](https://github.com/mrashieee/airmitra#readme)
 
-## Hosts
+## Other hosts
 
-| Project | What it does | Stack | Status |
-| --- | --- | --- | --- |
-| **[Room Check](https://github.com/mrashieee/room-check)** | Presenter tool you host yourself, with QR polls, surveys, and Live Hands | Node, WebSocket | v3.1.1 |
-| **[Farm Shed](https://github.com/mrashieee/farm-shed-helper-personal)** | Touchless shed dashboard with palm lock and dwell controls | Python, OpenCV, MediaPipe | Prototype |
-| **[Cisco Notes](https://github.com/mrashieee/studying-cisco-networking)** | Cisco Networking Basics notes and Packet Tracer labs | Packet Tracer, Linux | In progress |
-| **[ToDo Py](https://github.com/mrashieee/todo-py)** | CS50P final project: gamified terminal task tracker | Python | Done |
+| Project | When | What it does | Stack | Status |
+| --- | --- | --- | --- | --- |
+| **[Room Check](https://github.com/mrashieee/room-check)** | Oct 2026 | Presenter tool you host yourself, with QR polls, surveys, and Live Hands | Node, WebSocket | v3.1.1 |
+| **[Farm Shed](https://github.com/mrashieee/farm-shed-helper-personal)** | Nov 2026 | Touchless shed dashboard with palm lock and dwell controls | Python, OpenCV, MediaPipe | Prototype |
+| **[Cisco Notes](https://github.com/mrashieee/studying-cisco-networking)** | Oct 2026 | Cisco Networking Basics notes and Packet Tracer labs | Packet Tracer, Linux | In progress |
+| **[ToDo Py](https://github.com/mrashieee/todo-py)** | May 2026 | CS50P final project: gamified terminal task tracker | Python | Done |
 
 AirMitra and Room Check were built with AI help. Farm Shed was built at TinkerHub Saturday Hack Night with a teammate. I mention this so I don't overclaim the stack.
 
