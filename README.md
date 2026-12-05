@@ -93,7 +93,7 @@ Room Check, AirMitra, and Farm Shed were built with AI help. Farm Shed was built
 Two ALISS seminar papers. Both are student literature reviews, not peer-reviewed publications.
 
 - **[AI on Edge](writing/ai-on-edge.md)** · TinyML and local inference across ESP32, Arduino, and Raspberry Pi. ALISS 2026.
-- **[Network Security and Forensic Footprints](writing/network-security-forensics.md)** · How Windows and Linux differ in telemetry, intrusion visibility, and forensic traces. ALISS 2025/26.
+- **[Network Security and Forensic Footprints](writing/network-security-forensics.md)** · How Windows and Linux differ in telemetry, intrusion visibility, and forensic traces. ALISS 2025.
 
 ## Receipts
 

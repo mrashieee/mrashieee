@@ -2,11 +2,11 @@
 
 **A Comparative Analysis of Data Collection, Intrusion Visibility, and Traffic Behavior in Windows and Linux Systems**
 
-**ALISS 2025/26 Seminar Series** · 11 pages · 19 slides
+**ALISS 2025 Seminar Series** · 11 pages · 19 slides
 
 [Paper](pdfs/network-security-forensics-paper.pdf) · [Slides](pdfs/network-security-forensics-slides.pdf)
 
-Student literature review for the ALISS 2025/26 seminar series. Not a peer-reviewed publication.
+Student literature review for the ALISS 2025 seminar series. Not a peer-reviewed publication.
 
 ## Abstract
 
