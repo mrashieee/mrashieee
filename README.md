@@ -86,7 +86,7 @@ Room Check, AirMitra, and Farm Shed were built with AI help. Farm Shed was built
 | --- | --- | --- |
 | DevOps | Linux, networking, running my own tools | learning |
 | AI / ML | Python, CS50P, TinyML reading | exploring |
-| Cisco Networking Basics | Module 11: DHCP | in progress |
+| Cisco Networking Basics | Module 12: Gateways to Other Networks | in progress |
 
 ## Writing
 
@@ -102,7 +102,7 @@ Two ALISS seminar papers. Both are student literature reviews, not peer-reviewed
 
 ## Cisco log
 
-I write up each module as I go. Notes through [Module 11: DHCP](https://github.com/mrashieee/studying-cisco-networking/blob/main/modules/module-11.md), plus [labs](https://github.com/mrashieee/studying-cisco-networking/tree/main/labs) and the [full repo](https://github.com/mrashieee/studying-cisco-networking).
+I write up each module as I go. Notes through [Checkpoint Exam 3](https://github.com/mrashieee/studying-cisco-networking/blob/main/modules/checkpoint-exam-3.md), covering modules 8 to 11. Module 12: Gateways to Other Networks is next. Also [labs](https://github.com/mrashieee/studying-cisco-networking/tree/main/labs) and the [full repo](https://github.com/mrashieee/studying-cisco-networking).
 
 ---
 
