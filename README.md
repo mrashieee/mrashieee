@@ -35,7 +35,7 @@ Room Check, shipped in October 2026, is a presenter tool for the room in front o
 - **Local first.** The projector and the deck stay on the presenter laptop.
 - **QR audience, no app.** Phones join through a temporary Cloudflare tunnel for the page and API only.
 - **No video stack.** No WebRTC, no TURN, no media server. That was on purpose.
-- **Tested release.** v3.1.1 with 24 unit tests, 15 Chromium workflows, and CI on Node 22 and 24.
+- **Tested release.** v3.2.0 with 26 unit tests, 15 Chromium workflows, and CI on Node 22 and 24.
 
 **Stack:** Node, Express, WebSocket, Playwright, GitHub Actions.
 
@@ -79,6 +79,16 @@ Room Check, AirMitra, and Farm Shed were built with AI help. Farm Shed was built
   <source media="(prefers-color-scheme: dark)" srcset="assets/network-map-dark.svg">
   <img src="assets/network-map-light.svg" alt="Project network map: AirMitra reads CPCB, OpenAQ and CAMS for a household brief; Room Check links phones and a projector; Farm Shed turns webcam frames into simulated controls; Cisco Notes turns Packet Tracer labs into Linux practice; ToDo Py stores tasks in JSON." width="100%" />
 </picture>
+
+## Recent work
+
+<!-- AUTO:RECENT:START -->
+_Updated 07 December 2026_
+
+- **[room-check](https://github.com/mrashieee/room-check)** — chore(release): v3.2.0 (07 Dec 2026) · release `v3.2.0`
+- **[studying-cisco-networking](https://github.com/mrashieee/studying-cisco-networking)** — Exam done will be moving to module 12 (06 Dec 2026)
+- **[airmitra](https://github.com/mrashieee/airmitra)** — Harden rate limits, brief cache, health, and Gemini budget (05 Dec 2026) · release `v1.0.1`
+<!-- AUTO:RECENT:END -->
 
 ## Currently
 
