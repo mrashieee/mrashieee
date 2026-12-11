@@ -80,6 +80,16 @@ Room Check, AirMitra, and Farm Shed were built with AI help. Farm Shed was built
   <img src="assets/network-map-light.svg" alt="Project network map: AirMitra reads CPCB, OpenAQ and CAMS for a household brief; Room Check links phones and a projector; Farm Shed turns webcam frames into simulated controls; Cisco Notes turns Packet Tracer labs into Linux practice; ToDo Py stores tasks in JSON." width="100%" />
 </picture>
 
+## Recent work
+
+<!-- AUTO:RECENT:START -->
+_Updated 11 December 2026_
+
+- **[room-check](https://github.com/mrashieee/room-check)** — chore(release): v3.2.0 (07 Dec 2026) · release `v3.2.0`
+- **[studying-cisco-networking](https://github.com/mrashieee/studying-cisco-networking)** — Exam done will be moving to module 12 (06 Dec 2026)
+- **[airmitra](https://github.com/mrashieee/airmitra)** — Harden rate limits, brief cache, health, and Gemini budget (05 Dec 2026) · release `v1.0.1`
+<!-- AUTO:RECENT:END -->
+
 ## Currently
 
 | Destination | Next hop | Status |
